@@ -1,10 +1,3 @@
-<img width="467" height="578" alt="Screenshot 2026-12-16 213227" src="https://github.com/user-attachments/assets/093b16a5-2d69-4831-8a17-b0aace52d4c9" />
-<img width="1796" height="875" alt="Screenshot 2026-12-16 213254" src="https://github.com/user-attachments/assets/fc8340a9-8b3d-4ba5-85a4-6b8126d3d57c" />
-<img width="1776" height="670" alt="Screenshot 2026-12-16 213310" src="https://github.com/user-attachments/assets/d1609537-168b-48e2-9ea1-6a3c1583e625" />
-<img width="1812" height="666" alt="Screenshot 2026-12-16 213321" src="https://github.com/user-attachments/assets/98117ee5-4949-4a74-a346-3485584f7a7a" />
-<img width="1815" height="757" alt="Screenshot 2026-12-16 213406" src="https://github.com/user-attachments/assets/deddfdd3-4d2a-4e87-b43a-dde1cbfb6821" />
-
-
 # Smart Waste Management System
 
 A MERN Stack web application that allows citizens to report garbage-filled areas and helps administrators manage waste collection requests efficiently.
@@ -226,3 +219,23 @@ GitHub: https://github.com/mahalak20607-ux
 
 **Project:** Smart Waste Management System  
 **Stack:** MERN (MongoDB, Express.js, React.js, Node.js)
+
+## 📸 Project Screenshots
+
+### 1. Login Page
+![Login Page](screenshoots/login.png)
+
+### 2. User Dashboard
+![User Dashboard](screenshoots/user-dashboard.png)
+
+### 3. Report Garbage
+![Report Garbage](screenshoots/report-garbage.png)
+
+### 4. Admin Dashboard
+![Admin Dashboard](screenshoots/admin-dashboard.png)
+
+### 5. MongoDB Database
+![MongoDB Database](screenshoots/mongodb.png)
+
+### 6. REST API Testing
+![REST API Testing](screenshoots/rest-api.png)
