@@ -220,3 +220,14 @@ GitHub: https://github.com/mahalak20607-ux
 **Project:** Smart Waste Management System  
 **Stack:** MERN (MongoDB, Express.js, React.js, Node.js)
 
+
+<img width="583" height="662" alt="Screenshot 2026-12-17 094439" src="https://github.com/user-attachments/assets/9c503b25-7104-4473-8713-f0323c0fbe39" />
+<img width="1908" height="947" alt="Screenshot 2026-12-17 095211" src="https://github.com/user-attachments/assets/8007425b-5189-4540-81fc-69bc265369a2" />
+<img width="1817" height="817" alt="Screenshot 2026-12-17 095223" src="https://github.com/user-attachments/assets/db6f33d6-746c-4cfb-a445-cefd25730b6e" />
+<img width="1823" height="847" alt="Screenshot 2026-12-17 095236" src="https://github.com/user-attachments/assets/01c0351a-5db4-414b-9001-bfafb01d83cf" />
+<img width="1855" height="908" alt="Screenshot 2026-12-17 095352" src="https://github.com/user-attachments/assets/cee1641c-d60a-43f6-b6ea-5e2decf4320f" />
+
+
+
+
+
