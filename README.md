@@ -220,16 +220,3 @@ GitHub: https://github.com/mahalak20607-ux
 **Project:** Smart Waste Management System  
 **Stack:** MERN (MongoDB, Express.js, React.js, Node.js)
 
-## 📸 Project Screenshots
-
-### 1. Login Page
-![Login Page](screenshoots/login.png)
-
-### 2. User Dashboard
-![User Dashboard](screenshoots/user-dashboard.png)
-
-### 3. Report Garbage
-![Report Garbage](screenshoots/report-garbage.png)
-
-### 4. Admin Dashboard
-![Admin Dashboard](screenshoots/admin-dashboard.png)
