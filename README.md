@@ -233,9 +233,3 @@ GitHub: https://github.com/mahalak20607-ux
 
 ### 4. Admin Dashboard
 ![Admin Dashboard](screenshoots/admin-dashboard.png)
-
-### 5. MongoDB Database
-![MongoDB Database](screenshoots/mongodb.png)
-
-### 6. REST API Testing
-![REST API Testing](screenshoots/rest-api.png)
